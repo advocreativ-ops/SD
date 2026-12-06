@@ -1,0 +1,16 @@
+{
+  "name": "Saheed’s Personal App",
+  "short_name": "Saheed",
+  "id": "/SD/",
+  "start_url": "/SD/",
+  "scope": "/SD/",
+  "display": "fullscreen",
+  "display_override": ["fullscreen", "standalone"],
+  "orientation": "any",
+  "background_color": "#4f46e5",
+  "theme_color": "#4f46e5",
+  "icons": [
+    {"src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable"},
+    {"src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"}
+  ]
+}
